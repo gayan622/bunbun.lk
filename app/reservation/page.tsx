@@ -12,7 +12,7 @@ export default function ReservationPage() {
 
   return (
     <main className="bg-[#FAF6EE]">
-      <Header onOpenCart={() => setIsCartOpen(true)}  cart={cart} />
+      <Header onOpenCart={() => setIsCartOpen(true)}    />
       
                 {/* Cart Drawer component */}
                     <CartDrawer open={isCartOpen} setOpen={setIsCartOpen}    />

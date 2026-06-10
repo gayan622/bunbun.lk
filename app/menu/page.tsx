@@ -75,10 +75,10 @@ export default function MenuPage() {
 
   return (
     <main className="bg-[#FAF6EE]">
-      <Header onOpenCart={() => setIsCartOpen(true)}  cart={cart} />
+      <Header onOpenCart={() => setIsCartOpen(true)}    />
 
         {/* Cart Drawer component */}
-      <CartDrawer open={isCartOpen} setOpen={setIsCartOpen}  cart={cart}  />
+      <CartDrawer open={isCartOpen} setOpen={setIsCartOpen}    />
 
       <section className="px-4 py-12">
         <div className="mx-auto max-w-7xl">

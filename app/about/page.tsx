@@ -12,7 +12,7 @@ export default function AboutPage() {
 
   return (
     <main className="bg-[#FAF6EE] min-h-screen text-[#1C1A17]">
-      <Header onOpenCart={() => setIsCartOpen(true)}  cart={cart} />
+      <Header onOpenCart={() => setIsCartOpen(true)}    />
       <CartDrawer open={isCartOpen} setOpen={setIsCartOpen} />
 
       <section className="px-4 py-16">

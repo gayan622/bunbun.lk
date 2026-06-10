@@ -30,7 +30,7 @@ export default function CheckoutPage() {
 
   return (
     <main className="bg-[#FAF6EE] min-h-screen">
-      <Header onOpenCart={() => setIsCartOpen(true)}  cart={cart} />
+      <Header onOpenCart={() => setIsCartOpen(true)}   />
       <CartDrawer open={isCartOpen} setOpen={setIsCartOpen} />
 
       <section className="px-4 py-12">

@@ -22,7 +22,7 @@ export default function GalleryPage() {
 const [cart, setCart] = useState([])
   return (
     <main className="bg-[#FAF6EE] min-h-screen">
-      <Header onOpenCart={() => setIsCartOpen(true)}  cart={cart} />
+      <Header onOpenCart={() => setIsCartOpen(true)}    />
 
       <CartDrawer
         open={isCartOpen}
